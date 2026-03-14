@@ -1,5 +1,5 @@
-#ifndef LCDCHOICE
-#define LCDCHOICE
+#ifndef __LCD_CHOICE_H__
+#define __LCD_CHOICE_H__
 
 void ChoiceRental();
 void ChoiceReturn();

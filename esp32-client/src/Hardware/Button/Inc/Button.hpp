@@ -1,5 +1,5 @@
-#ifndef BUTTON_H
-#define BUTTON_H
+#ifndef __BUTTON_H__
+#define __BUTTON_H__
 
 #include <Arduino.h>
 // ESP32 버튼 핀 셋팅값(우산)

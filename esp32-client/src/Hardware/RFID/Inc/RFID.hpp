@@ -1,5 +1,5 @@
-#ifndef RFID_H
-#define RFID_H
+#ifndef __RFID_H__
+#define __RFID_H__
 
 #include <SPI.h>
 #include <MFRC522.h>

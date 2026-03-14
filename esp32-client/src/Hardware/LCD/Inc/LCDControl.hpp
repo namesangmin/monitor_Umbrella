@@ -1,5 +1,5 @@
-#ifndef LCDCONTROL_H
-#define LCDCONTROL_H
+#ifndef __LCDCONTROL_H__
+#define __LCDCONTROL_H__
 #include <Arduino.h>
 #include <LiquidCrystal_I2C.h>
 

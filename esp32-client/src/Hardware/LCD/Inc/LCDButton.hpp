@@ -1,5 +1,5 @@
-#ifndef LCDButton_H
-#define LCDButton_H
+#ifndef __LCDButton_H__
+#define __LCDButton_H__
 
 void ButtonPrompt();                // 대여/반납 안내
 void ButtonRentalPressed();         // 대여 버튼 눌림

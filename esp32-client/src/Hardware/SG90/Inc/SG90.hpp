@@ -1,5 +1,5 @@
-#ifndef SERVO_H
-#define SERVO_H
+#ifndef __SERVO_H__
+#define __SERVO_H__
 #include <ESP32Servo.h>
 
 void initServo(int servoPin);
